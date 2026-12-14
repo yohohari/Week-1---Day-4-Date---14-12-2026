@@ -1,0 +1,4 @@
+1. Use a Jupyter Notebook for data analysis, experiments, and visualization.
+2. Notebooks allow us to run code cell by cell and display outputs easily.
+3. Use a .py file for writing reusable code, scripts, and applications.
+4. Python files are useful for automation and running complete programs.
